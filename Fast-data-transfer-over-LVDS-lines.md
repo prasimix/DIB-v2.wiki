@@ -28,6 +28,10 @@ Best way would be to use complete bank for data transfer between modules.
 
 ![LVDS IN>OUT](https://pbs.twimg.com/media/ENJYPHUXUAA7l7q?format=jpg&name=small)
 
+Sample code:
+
+[GPDI_mirror](https://github.com/goran-mahovlic/GPDI_mirror)
+
 Documents:
 Page 11 table 3.2. Differential I/O Standards
 
