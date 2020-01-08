@@ -44,7 +44,7 @@ When all is done you can export STEP file
 
 And import into freecad
 
-![Import](https://github.com/prasimix/DIB-v2/blob/master/pics/tutorial/3D_models/7_kicad_Render_Import_freeCad.png)
+![Import_freeCad](https://github.com/prasimix/DIB-v2/blob/master/pics/tutorial/3D_models/11_freecad.png)
 
 Do same for each module and import them all in freecad
 
